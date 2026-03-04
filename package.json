@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "casc8",
   "version": "1.0.0",
   "license": "MIT",
@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "0.901.0",
-    "@angular/cli": "9.1.0",
+    "@angular/cli": "9.1.15",
     "@angular/compiler-cli": "^9.1.0",
     "@angular/language-service": "^9.1.0",
     "@ngneat/spectator": "^5.9.0",
